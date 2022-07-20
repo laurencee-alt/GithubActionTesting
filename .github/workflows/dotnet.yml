@@ -2,10 +2,22 @@ name: .NET
 
 on:
   pull_request:
+    paths:
+      - '**.cs'
+      - '**.csproj'
+      - '**.sln'
+      - '**appSettings*.json'
+      - '**Dockerfile'
 
   push:
     branches: 
       - main
+    paths:
+      - '**.cs'
+      - '**.csproj'
+      - '**.sln'
+      - '**appSettings*.json'
+      - '**Dockerfile'
 
 jobs:
   build:
